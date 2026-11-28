@@ -448,5 +448,12 @@
     "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/1795883541604_badge-land.png",
     "sourceTaskId": "znqa",
     "weight": 1
+  },
+  "znqa_guardian": {
+    "name": "竹南守護者",
+    "description": "竹南尋寶隊",
+    "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/1795883601634_supreme-badge.png",
+    "sourceTaskId": "znqa",
+    "weight": 1
   }
 }
