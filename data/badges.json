@@ -427,5 +427,12 @@
     "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/behavior_12.png",
     "sourceTaskId": "6htw",
     "weight": 2
+  },
+  "znqa_folk": {
+    "name": "民俗傳承者",
+    "description": "竹南尋寶隊",
+    "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/1795883407258_badge-folk.png",
+    "sourceTaskId": "znqa",
+    "weight": 1
   }
 }
