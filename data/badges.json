@@ -441,5 +441,12 @@
     "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/1795883475941_badge-harbor.png",
     "sourceTaskId": "znqa",
     "weight": 1
+  },
+  "znqa_land": {
+    "name": "海岸巡守者",
+    "description": "竹南尋寶隊",
+    "iconUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/badges/1795883541604_badge-land.png",
+    "sourceTaskId": "znqa",
+    "weight": 1
   }
 }
