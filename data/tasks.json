@@ -148,5 +148,18 @@
     "sortOrder": 0,
     "hasLeaderboard": false,
     "isActive": true
+  },
+  {
+    "id": "znqa",
+    "bannerUrl": "https://raw.githubusercontent.com/ericvu-cd/gamehub-test/main/data/images/tasks/1795883273976_gamehub-cover-natural.jpg",
+    "title": "竹南尋寶隊",
+    "description": "竹南文化問答",
+    "colorTheme": "peach",
+    "link": "https://ericvu-cd.github.io/znqa/",
+    "entryCost": 0,
+    "unlockConditions": [],
+    "sortOrder": 6,
+    "hasLeaderboard": false,
+    "isActive": true
   }
 ]
